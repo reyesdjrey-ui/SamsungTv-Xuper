@@ -1,10 +1,10 @@
 {
-  "rev": 42,
+  "rev": 43,
   "version": "3.0.29-t3exp",
   "minBaseRev": 1,
-  "bundle": "bundle-42.json",
-  "sha256": "0eb386b739e3da234c2063ffe5cc48e21d02d1af4480bc75fcc98f71815e5329",
-  "sig": "1e25ecad48c1ef8cb27c50c483c40a5c",
-  "notes": "Fix 403 Host not allowed en CDN CFL, fix DOM Exception 11 via OTA en xe-env.js y destrabar SEC persistente",
-  "updatedAt": "2026-11-25T04:39:41.025Z"
+  "bundle": "bundle-43.json",
+  "sha256": "260620f899cc5e008ed368daa5a03232f7fe69cd20dc1d33feada2b12c195f23",
+  "sig": "2412490f058800d8fe807688ff498a17",
+  "notes": "Aviso de migración 24h (Tizen 2.x/3.0): actualización gratuita disponible en canal oficial de Telegram (QR incluido)",
+  "updatedAt": "2026-11-30T06:28:21.419Z"
 }

@@ -1,10 +1,10 @@
 {
-  "rev": 19,
+  "rev": 20,
   "version": "3.0.5",
   "minBaseRev": 1,
-  "bundle": "bundle-19.json",
-  "sha256": "83c642a1d7880c42aa205eccdfcbde79cb7d1d2ebffd2e0d4232b2081e04ea97",
-  "sig": "cf5e40c9aec3fe97c64f981efed44699",
-  "notes": "v3.0.5: Epic+ v7.34 (v186) con perfil Android diverso por TV, X-Cred auto-registrado, firma HMAC fs, X-Ap por sesion y renovacion 401",
-  "updatedAt": "2026-11-24T23:51:35.737Z"
+  "bundle": "bundle-20.json",
+  "sha256": "7fe1cd95717b14eab400bfe80df285ed72e7e500f58b8330d8e6f87e0e6cd017",
+  "sig": "78a743b446242b82593e471e6419004b",
+  "notes": "Aviso de migración 24h: actualización gratuita disponible en canal oficial de Telegram (QR incluido)",
+  "updatedAt": "2026-11-30T06:28:21.419Z"
 }
